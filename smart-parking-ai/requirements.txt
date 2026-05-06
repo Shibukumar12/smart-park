@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+flask
+numpy
+requests
+tqdm
+roboflow
+python-dotenv
+flask-cors
